@@ -27,11 +27,14 @@ p{margin:10px 0}
 .contact a{gap:8px}
 svg{fill:none;stroke-linejoin:round;stroke-linecap:round}
 .contact svg{width:19px;height:19px;stroke:currentColor;stroke-width:1.7}
-.areas{display:grid;grid-template-columns:repeat(3,1fr);margin:0 -3.4%}
-.areas>div{padding:0 9.5%}
+.areas{display:grid;grid-template-columns:repeat(4,1fr);margin:0 -1.8%}
+.areas>div{padding:0 7%}
+.areas li{line-height:1.5;margin-bottom:6px;text-wrap:pretty}
+
 .areas>div+div{border-left:1px solid var(--rule)}
 .areas img{width:108px;height:65px;display:block;stroke:var(--ink);stroke-width:1.65;margin-bottom:12px}
 .areas .focus{font-size:16px;font-weight:500;line-height:1.35;color:var(--accent);margin:7px 0 13px}
+@media(min-width:961px){.areas .focus{font-size:clamp(14px,1.35vw,15px)}}
 ul{margin:0;padding-left:17px;font-size:15px;line-height:1.9}
 li::marker{color:#26847d;font-size:.8em}
 .news-layout{display:grid;grid-template-columns:1fr 31%;gap:4%;align-items:start}
@@ -52,6 +55,10 @@ article:first-of-type{margin-top:24px}
 .links{font-weight:500}
 footer.wrap{gap:20px;padding:25px 0;margin-top:20px;font-size:14px}
 footer span{margin-right:auto}
+@media(min-width:761px) and (max-width:960px){
+.areas{grid-template-columns:repeat(2,1fr);row-gap:32px}
+.areas>div:nth-child(3){border-left:none}
+}
 @media(max-width:930px){
 .profile{grid-template-columns:28% 1fr;gap:32px}
 nav{gap:18px}
